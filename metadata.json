@@ -1,0 +1,5 @@
+{
+  "name": "VoteBeat AI - 선거송 생성기",
+  "description": "Suno AI를 위한 전문적인 선거 로고송 프롬프트 생성기. 트로트, 락, 팝 등 다양한 장르의 음악적 특징을 정교하게 분석하여 최적의 프롬프트를 제공합니다.",
+  "requestFramePermissions": []
+}
